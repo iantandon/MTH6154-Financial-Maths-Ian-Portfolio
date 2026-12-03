@@ -29,7 +29,6 @@ $$
 r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1
 $$
 
-The APR figure which lenders use for advertising financial products is essentially the effective rate, as it measures the total growth/cost of capital.
 
 ## Continuous Compounding
 
@@ -38,11 +37,28 @@ then we call it continuous compounding. This is where $n \to \infty$.
 
 $$ \lim_{n\to\infty} P\left(1+\frac{r}{n}\right)^n = Pe^r $$
 
-
-
-
+The effective rate when using continously compounded interest is $r_{\text{eff}} = \frac{Pe^r-P}{P} = e^r-1. If an investment is compounded n times a year, then $P(1 + r/n) ^ {nT} = Pe^{rT}$. 
+We can also rearrange the formula to calculate the time for an investment to double in value, which can be simplified to $T = In(2) / r$.
 
 ## Variable Interest Rates
+
+Interest rates can change over time as markets change. Therefore, we may not be able to use a "constant" interest rate. Instead, we can represent them as a function of time $r(t)$.
+This is known as the instantaneous rate at time t (assuming continuous compounding).
+We can derive the rate at which an investment could grow by using its current value $(P(t))$ and the instantaneous interest rate $r(t)$. We can see that there is an expression using a differential equation.
+
+$$P'(t)=P(t)r(t)$$
+
+We can calculate the future value of an investment as interest rates change over time, and the interest is also being continuously compounded, by:
+
+$$P(t)=P(0)e^{\int_0^t r(u)du}$$
+
+This equation shows what the value of an investment is after a period. $P(0)$ is the initial amount that is deposited. The integral part of this equation is a representation of the accumulated interest in a certain time period $t$.
+
+The yield curve can be represented by the function: $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$
+
+
+
+
 
 
 
