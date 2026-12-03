@@ -1,26 +1,6 @@
 # 1. Interest rates
 
 [Back to contents](../README.md)
-## Notation
-- $P$: principal "deposited" or "invested"
-
-- $n$: number of times compounding occurs
-
-- $B(t)$: balance after t years
-
-- $t$: time, (measured in years)
-
-- $T$: total investment period or time to maturity (usually measured in years)
-
-- $r$: annual interest rate % (used as a decimal in the formulae)
-
-- $r_{\text{eff}}$: effective annual interest rate (rate after compounding effect has been implemented)
-
-- $e$: Euler's number
-
-- $i$: annual inflation rate % (used as a decimal in the formulae)
-
-- $r_{\text{real}}$: annual interest rate after adjusting for inflation % (used as a decimal in the formulae)
 
 ## Summary
 ## Simple Vs Compound Interest
@@ -28,18 +8,43 @@
 Simple interest is the interest that is added to the original principal amount for holding an investment for a period.
 The interest amount is dependent on the amount of principal originally deposited or invested.
 
-Simple interest works like this: $B(t) = P(1+rt)$.
+Simple interest works like this: $A = P\left(1+\frac{r}{n}\right)^{n}$
                   
 
 Compound interest is interest that is earned on both the original principal plus interest from previous compounding.
 The balance of the combined principal and interest is used to calculate the new value of the balance, which includes the interest from "compounding".
 
-Compound Interest works like this:follows $B(t) = P(1 + r/n)^{nt}$
-
-Nominal Vs Effective Rates
-
+Compound Interest works like this:follows $A = P(1 + r/n)^{nt}$
 
 [See Example 1](#example-1-simple-vs-compound)
+
+## Nominal Vs Effective Rates
+
+Interest is earned or paid on principal and interest that has been previously accumulated from past compounding. This means that the amount of interest after
+every time the capital is compounded affects how much money is effectively in your account by the end of the maturity of that investment. This means that
+the nominal interest rate is not an accurate measurement of return. To compute an accurate statistic to understand the real return, we use the effective rate, 
+which is a measure of the actual growth of capital while taking compounding into account.
+
+$$
+r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1
+$$
+
+The APR figure which lenders use for advertising financial products is essentially the effective rate, as it measures the total growth/cost of capital.
+
+## Continuous Compounding
+
+Compounding can occur at different frequencies. For example, it can be annually, semi-annually, quarterly, monthly, and so on. If the frequency is infinite, 
+then we call it continuous compounding. This is where $n \to \infty$.
+
+$$ \lim_{n\to\infty} P\left(1+\frac{r}{n}\right)^n = Pe^r $$
+
+
+
+
+
+## Variable Interest Rates
+
+
 
 ## My example
 ### Example 1: Simple vs Compound Interest
