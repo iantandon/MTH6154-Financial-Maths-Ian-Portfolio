@@ -36,6 +36,9 @@ The balance of the combined principal and interest is used to calculate the new 
 
 Compound Interest works like this:follows $B(t) = P(1 + r/n)^{nt}$
 
+Nominal Vs Effective Rates
+
+
 [See Example 1](#example-1-simple-vs-compound)
 
 ## My example
