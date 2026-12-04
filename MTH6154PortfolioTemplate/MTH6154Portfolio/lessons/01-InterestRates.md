@@ -44,9 +44,9 @@ We can also rearrange the formula to calculate the time for an investment to dou
 
 Interest rates can change over time as markets change. Therefore, we may not be able to use a "constant" interest rate. Instead, we can represent them as a function of time $r(t)$.
 This is known as the instantaneous rate at time t (assuming continuous compounding).
-We can derive the rate at which an investment could grow by using its current value $(P(t))$ and the instantaneous interest rate $r(t)$. We can see that there is an expression using a differential equation.
+We can derive the rate at which an investment could grow by using its current value $(P(0))$ and the instantaneous interest rate $r(t)$. We can see that there is an expression using a differential equation.
 
-$$P'(t)=P(t)r(t)$$
+$$P'(t)=P(t0)r(t)$$
 
 We can calculate the future value of an investment as interest rates change over time, and the interest is also being continuously compounded, by:
 
@@ -55,6 +55,26 @@ $$P(t)=P(0)e^{\int_0^t r(u)du}$$
 This equation shows what the value of an investment is after a period. $P(0)$ is the initial amount that is deposited. The integral part of this equation is a representation of the accumulated interest in a certain time period $t$.
 
 The yield curve can be represented by the function: $\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du$
+
+The yield curve can be used to calculate an average interest rate, which represents the rate for the investment period. This is useful in the case of variable interest rates. 
+Once we have $\bar{r}(t)$ we can use this rate to determine the value of $(P(t))$ by doing:
+
+$$P(t)=P(0)e^{\bar{r}(t)t}$$
+
+We can also calculate the effective interest rate, which takes into account multiple compounding periods by:
+
+$$r_{eff}(T)=e^{\bar{r}(T)}-1$$
+
+## Inflation
+
+Inflation is an increase in the general price level. This can be represented as a percentage calculated by taking the percentage change in the price level between the year t and year t-1.
+Inflation can be represented in annualised form by $r_{inf}$. This represents how much you accumulated must grow by for the capital to have the same purchasing power after a year.
+
+To see a performance of an investment we have to factor in inflation to see the real growth. The real growth $r_{a} is the real interest rate or the inflation-adjusted interest rate. We can calculate the real interest rate by
+
+$$r_a = \frac{r - r_{inf}}{1 + r_{inf}}$$
+
+
 
 
 
