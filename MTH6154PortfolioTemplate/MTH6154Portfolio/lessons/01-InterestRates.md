@@ -68,12 +68,19 @@ $$r_{eff}(T)=e^{\bar{r}(T)}-1$$
 ## Inflation
 
 Inflation is an increase in the general price level. This can be represented as a percentage calculated by taking the percentage change in the price level between the year t and year t-1.
-Inflation can be represented in annualised form by $r_{inf}$. This represents how much you accumulated must grow by for the capital to have the same purchasing power after a year.
+Inflation can be represented in annualised form by $r_{inf}$. This represents how much you accumulated capital must grow for the capital to have the same purchasing power after a year.
 
-To see a performance of an investment we have to factor in inflation to see the real growth. The real growth $r_{a} is the real interest rate or the inflation-adjusted interest rate. We can calculate the real interest rate by
+To see the performance of an investment, we have to factor in inflation to see the real growth. The real growth $r_{a} is the real interest rate or the inflation-adjusted interest rate. We can calculate the real interest rate by
 
 $$r_a = \frac{r - r_{inf}}{1 + r_{inf}}$$
 
+When we have compounding effects throughout the year we use the effective rate instead of the nominal rate to determine inflation adjusted returns by:
+
+$$r_a = \frac{r_{eff} - r_{inf}}{1 + r_{inf}}$$.
+
+When inflation rates are low we can approximate real returns by :
+
+$$r_a\approx r_{eff}-r_{inf}$$
 
 
 
