@@ -97,10 +97,10 @@ If I leave the money in this savings account for 2 years, then:
    
 $$A = P(1 + r/n)^{nt}$$
 
-$P$ = 1000
-$r$ = .04
-$n$ = 12
-$T$ = 2
+- $P$ = 1000
+- $r$ = .04
+- $n$ = 12
+- $T$ = 2
 
 $$A = 1000(1+.04/12)^{12 x 2}$$
 
