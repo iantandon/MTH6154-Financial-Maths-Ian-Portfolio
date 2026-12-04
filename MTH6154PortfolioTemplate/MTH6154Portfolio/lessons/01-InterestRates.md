@@ -37,7 +37,7 @@ then we call it continuous compounding. This is where $n \to \infty$.
 
 $$ \lim_{n\to\infty} P\left(1+\frac{r}{n}\right)^n = Pe^r $$
 
-The effective rate when using continously compounded interest is $r_{\text{eff}} = \frac{Pe^r-P}{P} = e^r-1. If an investment is compounded n times a year, then $P(1 + r/n) ^ {nT} = Pe^{rT}$. 
+The effective rate when using continously compounded interest is $r_{\text{eff}} = \frac{Pe^r-P}{P} = e^r-1$. If an investment is compounded n times a year, then $P(1 + r/n) ^ {nT} = Pe^{rT}$. 
 We can also rearrange the formula to calculate the time for an investment to double in value, which can be simplified to $T = In(2) / r$.
 
 ## Variable Interest Rates
