@@ -86,12 +86,38 @@ Q1) To work out PV and NPV:
 
 $$ PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^i} $$
 
-- $a_i$ 
+- $a_i$ = 7000, 8000
+- $r$ = .04
+- $n$ = 2
+- $T$ = 1,2
 
+$$PV=\frac{7000}{1.04}+\frac{8000}{(1.04)^2}$$
 
+$$PV = £14,127.22$$
 
+$$NPV=PV-P=£14,127.22-£12,000=£2127.22$$
 
+Q2) To calculate the IRR:
 
+$$£12,000=\frac{7000}{1+IRR}+\frac{8000}{(1+IRR)^2}$$
+
+Rearranging and simplifying the equation leads us to:
+
+$$12IRR^2+17IRR-3=0$$
+
+If we solve this quadratic:
+
+$$r=\frac{-17\pm\sqrt{17^2-4(12)(-3)}}{2(12)}$$
+
+$$r=\frac{-17\pm\sqrt{433}}{24}$$
+
+This gives us two solutions:
+
+$$r\approx0.15869 \quad \text{or} \quad r\approx-1.57536$$
+
+We can not use the negative rate; therefore, the $IRR$ is around 15.87%.
+
+Q3) The net present value is positive, and the Internal rate of return is greater than the effective market interest rate therefore, the investment will be worthwhile.
 
 ## Solved exercises
 
