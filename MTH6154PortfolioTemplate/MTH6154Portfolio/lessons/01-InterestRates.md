@@ -76,7 +76,7 @@ $$r_a = \frac{r - r_{inf}}{1 + r_{inf}}$$
 
 When we have compounding effects throughout the year we use the effective rate instead of the nominal rate to determine inflation adjusted returns by:
 
-$$r_a = \frac{r_{eff} - r_{inf}}{1 + r_{inf}}$$.
+$$$r_a = \frac{r_{eff} - r_{inf}}{1 + r_{inf}}$$.
 
 When inflation rates are low we can approximate real returns by :
 
