@@ -48,20 +48,50 @@ The net present value uses the present value of the asset's future cash flows an
 $$NPV=\sum_{k=1}^{n}\frac{C_k}{(1+r)^{t_k}}-C_0$$
 
 In this case, $r$ is known as the investor's required rate of return. This rate is essentially what an investor expects their return to be if they invest in the asset.
+If the NPV is negative, then this means that if the investor buys the asset and then receives the payments from it, it will not be worth the initial investment.
 
+## 2.3 Internal Rate of Return
 
-  
+The internal rate of return is the rate at which the net present value is equal to 0. This means that if an investor buys an asset, what rate of return do they really expect to achieve?
 
+$$0=\sum_{k=1}^{n}\frac{C_k}{(1+IRR)^{t_k}}-C_0$$
 
+# 2.4 Perpetuities
 
+A perpetuity is where the payments which are made at regular intervals continue indefinitely. Previously in the notes we looked at assets with maturities however perpetuities do not have a maturity.
+We can work out the present value of these infinite number of payments by doing:
 
-
-
+$$PV = C/r$$
 
 ## My example
+A businessman has a car manufacturing factory and needs to replace its machines as they are outdated.
+The businessman receives a quote of £12,000 from a company who sells machines which the businessman needs.
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+The businessman expects to earn £7,000 in year 1 and £5,500 in year 2.
+At the end of year, the businessman disposes of the machines as they become out of date for £2500: 
+
+| Time (Years) | Cash Flow (£) |
+| :---: | ---: |
+| 0 | -12,000 |
+| 1 | +7000 |
+| 2 | +5,500 + 2500|
+
+Assuming the effective market interest rate is 4%:
+
+1) Calculate the present value (PV) of the future cash flows and the net present value (NPV).
+2) Calculate the internal rate of return (IRR).
+3) Decide whether the investment is worthwhile.
+
+Q1) To work out PV and NPV:
+
+$$ PV=\sum_{i=1}^{n}\frac{a_i}{(1+r)^i} $$
+
+- $a_i$ 
+
+
+
+
+
 
 ## Solved exercises
 
