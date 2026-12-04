@@ -93,7 +93,7 @@ If I leave the money in this savings account for 2 years, then:
 2) What is the effective annual interest rate?
 3) What is the inflation-adjusted effective interest rate if inflation is 3.6%?
 
-1) We need to find the accumulated value in the account, which is represented by:
+Q1) We need to find the accumulated value in the account, which is represented by:
    
 $$A = P(1 + r/n)^{nt}$$
 
