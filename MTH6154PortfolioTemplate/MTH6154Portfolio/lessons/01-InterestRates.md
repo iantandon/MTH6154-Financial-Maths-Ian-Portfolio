@@ -8,13 +8,15 @@
 Simple interest is the interest that is added to the original principal amount for holding an investment for a period.
 The interest amount is dependent on the amount of principal originally deposited or invested.
 
-Simple interest works like this: $A = P\left(1+\frac{r}{n}\right)^{n}$
+Simple interest works like this: 
+$$A = P\left(1+\frac{r}{n}\right)^{n}$$
                   
 
 Compound interest is interest that is earned on both the original principal plus interest from previous compounding.
 The balance of the combined principal and interest is used to calculate the new value of the balance, which includes the interest from "compounding".
 
-Compound Interest works like this:follows $A = P(1 + r/n)^{nt}$
+Compound Interest works like this:
+$$A = P(1 + r/n)^{nt}$$
 
 [See Example 1](#example-1-simple-vs-compound)
 
