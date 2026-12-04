@@ -84,27 +84,27 @@ When inflation rates are low we can approximate real returns by :
 $$r_a\approx r_{eff}-r_{inf}$$
 
 
-
-
-
-
-
-
 ## My example
-### Example 1: Simple vs Compound Interest
-If £100 is deposited into two accounts, A and B, for 5 years.
-A) Pays simple interest at a rate of 5%
-B) Pays compound interest at a rate of 5%
+Investment Returns
 
-Which account will have the highest balance after 5 years?
+Let's say I deposit £1000 into a savings account at XYZ Bank, which currently offers a nominal interest rate of 4% compounded monthly.
+If I leave the money in this savings account for 2 years, then:
+1) What will be the end balance in my account after the 2 years?
+2) What is the effective annual interest rate?
+3) What is the inflation-adjusted effective interest rate if inflation is 3.6%?
 
-After 5 years, Account A will contain: £125
-              Account B will contain: £127.63
+1) We need to find the accumulated value in the account, which is represented by:
+   
+$$A = P(1 + r/n)^{nt}$$
 
-Despite the annual rate being the same for both accounts, Account B has a higher ending balance. This is because the interest stays in the account; hence
-when compounding occurs at the end of the year, the interest earned is higher because the balance on which interest is paid is higher in Account B.
+$P$ = 1000
+$r$ = .04
+$n$ = 12
+$T$ = 2
 
-As the time period of holding an investment increases, compound interest pays more than simple interest, widening the gap of interest earned every year.
+$$A = 1000(1+.04/12)^{12 x 2}$$
+
+$$A = £1083.14$$
 
 ## Solved exercises
 
