@@ -106,6 +106,20 @@ $$A = 1000(1+.04/12)^{12 x 2}$$
 
 $$A = £1083.14$$
 
+Q2) To find the effective annual interest rate we use:
+
+$$r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1$$
+
+- $r$ = .04
+- $n$ = 12
+
+$$r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1$$
+
+$$r_{\text{eff}} = (1+\frac{.04}{12}\right)^{12} - 1$$
+
+$$r_{\text{eff}} = 4.074%$$
+
+
 ## Solved exercises
 
 ### Exercise 1.x (from Exercise Sheet 1)
