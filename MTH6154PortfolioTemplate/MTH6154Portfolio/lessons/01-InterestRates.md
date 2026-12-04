@@ -115,7 +115,7 @@ $$r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1$$
 
 $$r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1$$
 
-$$r_{\text{eff}} = (1+\frac{.04}{12}\right)^{12} - 1$$
+$$r_{\text{eff}} = (1+\frac{.04}{12})^{12} - 1$$
 
 $$r_{\text{eff}} = 4.074%$$
 
