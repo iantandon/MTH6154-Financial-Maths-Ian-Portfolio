@@ -113,12 +113,20 @@ $$r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1$$
 - $r$ = .04
 - $n$ = 12
 
-$$r_{\text{eff}} = \frac{P(1+r/n)^n-P}{P} =\left(1+\frac{r}{n}\right)^{n} - 1$$
-
 $$r_{\text{eff}} = (1+\frac{.04}{12})^{12} - 1$$
 
-$$r_{\text{eff}} = 4.074%$$
+$$r_{\text{eff}} = 4.074 $$
 
+Q3) To find the inflation-adjusted effective interest rate :
+
+$$r_a = \frac{r_{eff} - r_{inf}}{1 + r_{inf}} - 1$$
+
+- $r_{\text{eff}}$ = .04074
+- $r_{inf}$ = .04
+
+$$r_a = \frac{.04074 - .04}{1 + .04} - 1$$
+
+$$r_a = 0.458% $$
 
 ## Solved exercises
 
