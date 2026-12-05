@@ -31,7 +31,7 @@ Duration is the weighted average time at which payments in a series of cash flow
 
 $$\tau = \frac{\sum_{i=1}^{n} t_i \, C_i \, D(t_i)}{V(r)}$$
 
-- $/tau$ is duration
+- $\tau$ is duration
 
 Effective duration measures how sensitive the present value of a series of cash flows is to a change in the interest rate.
 The effective duration equation is:
