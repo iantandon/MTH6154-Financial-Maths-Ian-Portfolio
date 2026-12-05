@@ -27,11 +27,9 @@ We can measure how sensitive our present values are by using measurements such a
 
 Let us say there are two different investments which have the same present value. This does not mean that both of the investments have cash flows that are paid at the same time periods. This means that if there are changes in the interest rate, this could change the present value of both investments differently.  We use duration to help us understand the sensitivity of both investments to the interest rate.
 
-Duration is the weighted average time at which payments in a series of cash flows occur. The weights depend on the present value of each cash flow, which is represented by $w_i=C_iD(t_i)$, where $C_i$ is the individual cash flow and $D(t_i)$ is the corresponding discount factor. A payment that has a large present value will cause the duration to be closer to the date of that payment. If all the cash flows are positive, the duration will fall between the first and last payment. The duration equation is:
+Duration is the weighted average time at which payments in a series of cash flows occur. The weights depend on the present value of each cash flow, which is represented by $w_i=C_iD(t_i)$, where $C_i$ is the individual cash flow and $D(t_i)$ is the corresponding discount factor. A payment that has a large present value will cause the duration to be closer to the date of that payment. If all the cash flows are positive, the duration will fall between the first and last payment. The duration $(\tau)$ equation is:
 
 $$\tau = \frac{\sum_{i=1}^{n} t_i \, C_i \, D(t_i)}{V(r)}$$
-
-- $\tau$ is duration
 
 Effective duration measures how sensitive the present value of a series of cash flows is to a change in the interest rate.
 The effective duration equation is:
