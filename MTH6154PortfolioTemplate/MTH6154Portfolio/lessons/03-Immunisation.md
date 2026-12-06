@@ -78,13 +78,49 @@ Redington Immunisation is a risk management method that protects assets and liab
 Redington immunisation has some flaws. If, for example, there are assets or liabilities that contain options within them, that could mean this method of risk management won't work, as there could be non-parallel changes in the yield curve, in which case you would have to use key rate duration. Additionally, we say that the institution is protected when there is a small change in the interest rate; hence, it may not be protected when there are large changes in the interest rate.
 
 ## My example
+A pension fund needs to pay out a client in 4 years' time worth £50,000 pounds. The interest is continuously compounded at $r_0$ = 4%. To cover the liability, the fund plans to buy two zero-coupon bonds paying £$X$ at year 2 and £$Y$ at year 6.
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+(a) Find $P$ and $Q$ so that the fund satisfies the zero-order and first-order immunisation conditions?
+
+Find the present value of liability:
+
+$$V_L = 50000\,e^{-0.04 \times 4} = 50000\,e^{-0.16} = {£}42,607.19$$
+
+As there is only a single payment, the liability duration = $\tau_L = 4$.
+
+Zero-Order condition:
+
+$$X e^{-.04 x 2} + Y e^{-.04 x 6} = 42{,}607.19$$
+
+First-order condition:
+
+$$\frac{2 P e^{-0.08} + 6 Q e^{-0.24}}{42{,}607.19} = 4$$
+
+Therefore, we have a simultaneous equation:
+
+$$X + Y = 42{,}607.19$$
+
+$$2X + 6Y = 4(42{,}607.19)$$
+
+where:
+$$X = {£}23,077.91 {and} Y = {£}27,082.18
+
+(b) Calculate the convexities $c_A$ and $c_L$, and decide whether the fund is Redington immune. Use the second-order approximation to estimate the fund's net surplus if rates rise by 1%?
+
+Convexities:
+
+$$c_L = 4^2 = 16, \qquad c_A = \frac{2^2 x + 6^2 y}{x + y} = \frac{4 + 36}{2} = 20$$
+
+Since $c_A = 20 \ge c_L = 16$ and both earlier conditions hold, the fund is Redington immune.
+
+If rates change by 1%:
+
+$$V(r_0+\varepsilon) \approx \tfrac{1}{2}V_A(r_0)(c_A - c_L)\varepsilon^2 = \tfrac{1}{2}(42{,}607.19)(4)(0.01)^2 \approx \textbf{£8.52}$$
+
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 3.x (from Exercise Sheet 3)
 
 Question, then your solution.
 
