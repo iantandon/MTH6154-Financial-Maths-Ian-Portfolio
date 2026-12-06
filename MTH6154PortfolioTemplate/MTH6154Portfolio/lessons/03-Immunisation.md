@@ -103,7 +103,7 @@ $$X + Y = 42{,}607.19$$
 $$2X + 6Y = 4(42{,}607.19)$$
 
 where:
-$$X = {£}23,077.91 {and} Y = {£}27,082.18
+$$X = {£}23,077.91 {and} Y = {£}27,082.18$$
 
 (b) Calculate the convexities $c_A$ and $c_L$, and decide whether the fund is Redington immune. Use the second-order approximation to estimate the fund's net surplus if rates rise by 1%?
 
