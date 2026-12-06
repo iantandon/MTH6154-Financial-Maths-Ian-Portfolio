@@ -36,9 +36,46 @@ The effective duration equation is:
 
 $$\nu = -\frac{V'(r)}{V(r)}$$
 
-We can see in the equation that the numerator is the first derivative of the present value of the series of cash flows. This measures the rate at which the present value changes as the interest rate changes. 
+We can see in the equation that the numerator is the first derivative of the present value of the series of cash flows. This measures the rate at which the present value changes as the interest rate changes. The denominator contains the original present value of the series of cash flows, which means that the effective duration is measured in years. This is done to compare the change year on year. We add a negative sign due to the relationship between the interest rates and whether it is a positive or negative cash flow. Ie if it's a positive cash flow, the effective duration will be positive. When duration is higher, that means there is greater exposure to the interest rate risk.
 
+When continuous compounding occurs to the cash flows, the effective duration equals the duration ($\nu = \tau$). When there is annual or other frequency of compounding, we can write it as $$\nu = \beta\\tau$$ where $$\beta = \frac{1}{1+r/n}$$.
 
+## 3.3 Convexity
+
+When we work out duration, it gives us a linear relationship between the present value and interest rates; however, the relationship is not linear. Convexity measures the curvature of the duration relationship and allows us to accurately measure the change in present value due to interest rate changes.
+
+Convexity equation is:
+
+$$c=\frac{V''(r)}{V(r)}$$
+
+where: 
+
+- $V''(r) = \sum_{i=1}^{m} t_i^2\, C_i\, e^{-r t_i}$
+- $V(r)=\sum_{i=1}^{n}C_iD(t_i;r)$
+  
+giving us:
+
+$$c = \frac{\sum_{i=1}^{m} t_i^2\, C_i\, e^{-r t_i}}{\sum_{i=1}^{m} C_i\, e^{-r t_i}}$$
+
+$V''(r)$ is the second derivative of the present value of the series of cash flows. This represents the rate of change of the rate of change in the present value with a change in the interest rate. This essentially measures the change in slope, which is measuring the curvature. We divide again by the original present value of the cash flows, which removes the units. We can therefore measure the change in the present value when the interest rate has small changes more accurately by using the equation:
+
+$$V(r+\varepsilon) \approx V(r)\left(1 - \nu\,\varepsilon + \tfrac{1}{2}\,c\,\varepsilon^2\right)$$
+
+where:
+
+- $\epsilon$ is the small change in interest rate.
+- $\nu\epsilon$ is the effective duration x change in interest rate.
+- $\frac{1}{2}c\epsilon^2$ is convexity adjustment using the change in interest rate.
+
+## 3.4 Redington Immunisation
+
+Redington Immunisation is a risk management method that protects assets and liabilities from becoming unbalanced due to interest rate changes. This allows an institution's assets and liabilities to align so it doesn't cause shortfalls possibly causing default. Let us say the value of assets is $V_A(r_0)$ and value of liabilities is $V_A(r_0) = V_L(r_0)$ at the current interest rate $r_0$.For Redington Immunisation to be achieved, three conditions need to be followed:
+
+1)  The zero order Immunisation condition: $$V_A(r_0) = V_L(r_0)$$ where at todays rate $r_0$ the value of assets are equal to the liabilities
+2)  The first-order immunisation condition: $\nu_A = \nu_L$, where the effective duration of the assets and liabilities are equal. This makes the sensitivities of the rate of change of the present value of the assets and liabilities to interest equal.
+3)  The convexity: $c_A \ge c_L$, where a small change in interest rates makes sure that the value of assets is higher than the value of liabilities
+
+Redington immunisation has some flaws. If, for example, there are assets or liabilities that contain options within them, that could mean this method of risk management won't work, as there could be non-parallel changes in the yield curve, in which case you would have to use key rate duration. Additionally, we say that the institution is protected when there is a small change in the interest rate; hence, it may not be protected when there are large changes in the interest rate.
 
 ## My example
 
