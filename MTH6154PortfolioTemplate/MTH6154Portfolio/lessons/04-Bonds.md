@@ -45,6 +45,29 @@ This formula assumes annual coupon payments.
 
 In markets, interest rates are ever-changing; hence, we use this equation:
 
+$$PV = \sum_{i=1}^{n} C_i\, D(T_i) + RPD(T_n)$$
+
+- $C_i$ = Coupon payment at time $T_i$.
+- $D(T_i)$ = Discount factor for time $T_i$.
+- $P$ = Face value of the bond.
+- $R$ = Redemption factor.
+- $T_n$ = Maturity of the bond.
+- $n$ = Total number of coupon payments.
+
+## 4.3 No arbitrage principle and the law of one price
+
+Arbitrage is defined as a risk-free profit. Essentially means your investments takes no exposures in any risk in the market and you still are able to make a profit. Arbitrage opportunities, however, do not exist, as if there is an arbitrage opportunity, the stakeholders in the market will exploit the opportunity, meaning the market prices would stabilise itself hence remove the arbitrage opportunity from the market.
+
+If an arbitrage opportunity exists, it must meet the following three conditions:
+
+- The net initial investment $P(0)$ = 0
+- The future value has to be negative, $P(T)\geq0$
+- There must be a positive probability of making a profit, $P(T)>0$
+  
+The no-arbitrage assumption also assumes that trading in markets has no external costs, such as transaction costs and taxation.
+
+The law of one price states that two different assets with the same future cash flows must have equal prices today ($P_x = P_y$)
+
 
 
 
