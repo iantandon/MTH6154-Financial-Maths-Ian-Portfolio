@@ -94,7 +94,11 @@ $$s_T = (1 + r_T\,T)^{1/T} - 1$$
 
 ## 4.6 Forward Rates
 
-A forward rate
+A forward rate is an agreement made by an investor to either borrow or lend at a specific rate, decided at time = 0, in the future. A spot rate is the rate that an investor can receive today for any maturity. A forward rate is the rate which an investor can receive for a certain maturity after a certain number of years. Spot rates can be used to determine the forward rate, and forward rates can be used to determine the spot rate by the equation:
+
+
+
+
 
 ## My example
 
