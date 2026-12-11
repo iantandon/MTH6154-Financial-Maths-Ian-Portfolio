@@ -1,17 +1,16 @@
-# 1. Interest rates
-
+# 5. Stochastic Rates
 [Back to contents](../README.md)
 
 ## Summary
+# 5.1 Fixed Interest Rate Model
 
-In your own words, the main ideas of the lesson. Short sentences are fine.
+Stochastic rates are interest rates that are uncertain in the future. They are modelled as random variables with a probability distribution. In a simple fixed interest rate model the annual rate received is constant for the $n$ number of years. In reality interest rates are continously changing hence our rate we receive is uncertain thus we use stochastic rates. For example if we deposit money into an account with a fixed rate model we have an ending balance of
 
-Maths is written between dollar signs. For example `$A = P(1+i)^n$` shows
-as $A = P(1+i)^n$, and a displayed formula uses double dollars:
 
-$$
-\left(1+\frac{i^{(m)}}{m}\right)^m = 1+i
-$$
+
+
+
+
 
 ## My example
 
