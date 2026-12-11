@@ -14,9 +14,9 @@ where:
 -  $r_i$ = the interest rate $i$
 -  $p_i$ = the probability assigned to that interest rate
 
-Overall, the expected accumulated value can be represented by: $\mathbb{E}\big[P(1+R)^n\big] = P\,\mathbb{E}\big[(1+R)^n\big]$. As a note, Jensen's inequality states that $P\,\mathbb{E}\big[(1+R)^n\big] \ge P\,(1+\mathbb{E}[R])^n$, meaning that calculating expected accumulated value doesn't achieve the same value for both methods.
+Overall, the expected accumulated value can be represented by: $\mathbb{E}\big[P(1+R)^n\big] = P\,\mathbb{E}\big[(1+R)^n\big]$. As a note, Jensen's inequality states that $P\,\mathbb{E}\big[(1+R)^n\big] \ge P\,(1+\mathbb{E}[R])^n$, meaning that calculating the expected accumulated value doesn't yield the same value for both methods.
 
-We can calculate the variance and standard deviation of the expected accumulated value as a statistical measure:
+We can calculate the variance and standard deviation of the expected accumulated value as statistical measures:
 
 $$\text{Var}(A_n) = \mathbb{E}(A_n^2) - \mathbb{E}(A_n)^2$$
 $$\text{SD}(A_n) = \sqrt{\text{Var}(A_n)}$$
@@ -41,7 +41,7 @@ $$\text{Var}(PS_n) = P^2\Big(\mathbb{E}[S_n^2] - \big(\mathbb{E}[S_n]\big)^2\Big
 
 # 5.3 Growth of Regular Deposits
 
-Previous examples: we invest cash into an account and don't deposit any more after the initial investment. If an investor has excess earnings which he wants to invest at a later date, we can model his investment 
+Previous examples: we invest cash into an account and don't deposit any more after the initial investment. If an investor has excess earnings which he wants to invest at a later date, we can model his investment. 
 
   
 
