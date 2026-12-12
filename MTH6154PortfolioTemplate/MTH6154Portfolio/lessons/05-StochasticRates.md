@@ -109,9 +109,9 @@ The standard deviation of $\ln S_5$ is $\sqrt{0.032} \approx 0.17889$.
 
 Q2)
 
-$$P(A_5 \ge 25000) = P\!\left(S_5 \ge \tfrac{25000}{20000}\right) = P(S_5 \ge 1.25)$$
+$$P(A_5 \ge 25000) = P\\left(S_5 \ge \tfrac{25000}{20000}\right) = P(S_5 \ge 1.25)$$
 
-$$= 1 - \Phi\!\left(\frac{\ln 1.25 - 0.25}{\sqrt{0.032}}\right) = 1 - \Phi\!\left(\frac{0.22314 - 0.25}{0.17889}\right) = 1 - \Phi(-0.1501)$$
+$$= 1 - \Phi\\left(\frac{\ln 1.25 - 0.25}{\sqrt{0.032}}\right) = 1 - \Phi\\left(\frac{0.22314 - 0.25}{0.17889}\right) = 1 - \Phi(-0.1501)$$
 
 $$= \Phi(0.1501) = \textbf{0.5597}$$
 
@@ -123,7 +123,7 @@ Q4)
 
 Let $P_0$ be the amount she invests. We need the probability of falling short to be 5%:
 
-$$\Phi\!\left(\frac{\ln(25000/P_0) - 0.25}{0.17889}\right) = 0.05$$
+$$\Phi\\left(\frac{\ln(25000/P_0) - 0.25}{0.17889}\right) = 0.05$$
 
 Since $\Phi^{-1}(0.05) \approx -1.64485$:
 
