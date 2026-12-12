@@ -82,9 +82,53 @@ where $\Phi$ is the cumulative distribution function of the standard normal dist
 This method allows us to find the probability of an investor's capital reaching a certain return
 
 ## My example
+Sarah wants to buy a new car in five years, which she expects to cost £25,000. She invests £20,000 today to pay for it.
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+Each year's growth factor $1 + R_i$ is independent and identically distributed, with
+
+$$1 + R_i \sim \text{LogNormal}(0.05,\, 0.08^2)$$
+
+1)  Find the distribution of the growth factor and of Sarah's savings after five years.
+2)  What is the probability that Sarah will have enough money to buy the car?
+3)  Find the mean value of her savings after five years.
+4)  How much would Sarah need to invest today to be 95% sure she can afford the car? Explain what this means for her.
+
+Q1)
+
+$$S_n \sim \text{LogNormal}(n\mu,\, n\sigma^2)$$
+
+With $n = 5$, $\mu = 0.05$ and $\sigma = 0.08$:
+
+$$S_5 \sim \text{LogNormal}\big(5(0.05),\, 5(0.08^2)\big) = \text{LogNormal}(0.25,\, 0.032)$$
+
+Her savings are $A_5 = 20000\,S_5$, so
+
+$$\ln A_5 \sim N(\ln 20000 + 0.25,\; 0.032) = A_5 = \text{LogNormal}(10.1535,\; 0.032)$$
+
+The standard deviation of $\ln S_5$ is $\sqrt{0.032} \approx 0.17889$.
+
+Q2)
+
+$$P(A_5 \ge 25000) = P\!\left(S_5 \ge \tfrac{25000}{20000}\right) = P(S_5 \ge 1.25)$$
+
+$$= 1 - \Phi\!\left(\frac{\ln 1.25 - 0.25}{\sqrt{0.032}}\right) = 1 - \Phi\!\left(\frac{0.22314 - 0.25}{0.17889}\right) = 1 - \Phi(-0.1501)$$
+
+$$= \Phi(0.1501) = \textbf{0.5597}$$
+
+Q3)
+
+$$\mathbb{E}[A_5] = 20000\,e^{0.25 + 0.032/2} = 20000\,e^{0.266} \approx \textbf{£26,094.70}$$
+
+Q4)
+
+Let $P_0$ be the amount she invests. We need the probability of falling short to be 5%:
+
+$$\Phi\!\left(\frac{\ln(25000/P_0) - 0.25}{0.17889}\right) = 0.05$$
+
+Since $\Phi^{-1}(0.05) \approx -1.64485$:
+
+$$\ln\!\left(\frac{25000}{P_0}\right) = 0.25 - 1.64485(0.17889) = -0.04424$$
+$$P_0 = 25000\,e^{0.04424} \approx \textbf{£26,130.80}$$
 
 ## Solved exercises
 
