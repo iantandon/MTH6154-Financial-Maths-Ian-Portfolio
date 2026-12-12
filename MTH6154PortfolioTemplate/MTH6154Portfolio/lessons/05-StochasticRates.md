@@ -63,16 +63,23 @@ Where:
 
 # 5.4 Log-Normal Interest Rates
 
-A random variable $Y$ is log-normally distributed $\ln Y \sim N(\mu, \sigma^2) \iff Y \sim \text{LogNormal}(\mu, \sigma^2)$ when its natural logarithm is normally distributed $\ln Y \sim N(\mu, \sigma^2) \iff Y \sim \text{LogNormal}(\mu, \sigma^2)$.
+A random variable $Y$ is log-normally distributed $\ln Y \sim N(\mu, \sigma^2) \iff Y \sim \text{LogNormal}(\mu, \sigma^2)$ when its natural logarithm is normally distributed $\ln Y \sim N(\mu, \sigma^2) \iff Y \sim \text{LogNormal}(\mu, \sigma^2)$ where $Y = e^X$ and $Y = e^{X}, \qquad \text{where } X \sim N(\mu, \sigma^2)$. The random variable Y cannot take negative values since the natural logarithm of Y cannot take a negative value due to an error.
 
+We can now find out the distribution of the growth factor due to the nature of the log-normal distribution. If the annual rates are denoted by $R_i$, then the growth factor will be $1+R_i$. We can assume the growth factors are log-normally distributed, giving us:
 
+$$1 + R_i \sim \text{LogNormal}(\mu, \sigma^2)$$
 
+If we find the product of independent log-normal variables, the output is also log-normally distributed; hence we can model the growth factor after n years as:
 
-  
+$$S_n = \prod_{i=0}^{n-1}(1+R_i) \sim \text{LogNormal}(n\mu,\, n\sigma^2)$$
 
+We can find the cumulative distribution function of the accumulated growth factor as:
 
+$$P(S_n \le x) = \Phi\!\left(\frac{\ln x - n\mu}{\sqrt{n}\,\sigma}\right)$$
 
+where $\Phi$ is the cumulative distribution function of the standard normal distribution.
 
+This method allows us to find the probability of an investor's capital reaching a certain return
 
 ## My example
 
