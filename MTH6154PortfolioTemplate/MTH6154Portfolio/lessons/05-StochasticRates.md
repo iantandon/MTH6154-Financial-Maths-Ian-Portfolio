@@ -41,7 +41,29 @@ $$\text{Var}(PS_n) = P^2\Big(\mathbb{E}[S_n^2] - \big(\mathbb{E}[S_n]\big)^2\Big
 
 # 5.3 Growth of Regular Deposits
 
-Previous examples: we invest cash into an account and don't deposit any more after the initial investment. If an investor has excess earnings which he wants to invest at a later date, we can model his investment. 
+Previous examples: we invest cash into an account and don't deposit any more after the initial investment. If an investor has excess earnings which they want to invest at a later date, we can model their investment by doing:
+
+$$A_i = (A_{i-1} + P_{i-1})(1 + R_i)$$
+
+Where:
+
+-  $A_{i-1}$ is the accumulated balance at time $i-1$
+-  $A_i$ is the previous year's accumulated balance
+-  $P_{i-1}$ is the additional amount deposited at time $i-1$
+  
+  The expected accumulated balance can be determined by using the equation:
+
+  $$\mathbb{E}(A_i) = \big(\mathbb{E}(A_{i-1}) + P_{i-1}\big)(1+\mu)$$
+
+  where $\mu$ is the expected interest rate.
+
+  Additionally, if there are fixed annual contributions to an account, we can use the equation to determine the ending balance of the fund:
+
+  $$\mathbb{E}(A_n) = P\sum_{j=1}^{n}(1+\mu)^j$$
+
+# 5.4 Log-Normal Interest Rates
+
+
 
   
 
