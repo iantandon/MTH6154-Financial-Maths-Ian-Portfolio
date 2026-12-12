@@ -63,6 +63,9 @@ Where:
 
 # 5.4 Log-Normal Interest Rates
 
+A random variable $Y$ is log-normally distributed $\ln Y \sim N(\mu, \sigma^2) \iff Y \sim \text{LogNormal}(\mu, \sigma^2)$ when its natural logarithm is normally distributed $\ln Y \sim N(\mu, \sigma^2) \iff Y \sim \text{LogNormal}(\mu, \sigma^2)$.
+
+
 
 
   
