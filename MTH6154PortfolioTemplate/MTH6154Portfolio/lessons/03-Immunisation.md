@@ -126,5 +126,4 @@ Question, then your solution.
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx): This workbook shows interest-rate risk and how to hedge it across four tabs: assets vs liabilities as rates move (Interest Rate Risk), bond duration (Duration), convexity (Convexity), and splitting money between two bonds so a future liability is covered (Redington). Change the inputs in column B, rows 7–11, then look at the surplus in B30 and its rate table on the first tab; the results in B24:C30 on Duration; the approximation table from row 29 on Convexity; and whether it is Redington immune in cell B30 Redington.
