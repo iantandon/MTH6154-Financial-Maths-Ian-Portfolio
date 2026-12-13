@@ -120,9 +120,29 @@ $$V(r_0+\varepsilon) \approx \tfrac{1}{2}V_A(r_0)(c_A - c_L)\varepsilon^2 = \tfr
 
 ## Solved exercises
 
-### Exercise 3.x (from Exercise Sheet 3)
+### Exercise 3.1 (from Exercise Sheet 3)
 
-Question, then your solution.
+Find the duration of a perpetuity.
+
+$$\beta = \frac{1}{1+r}, \qquad PV = \frac{C\beta}{1-\beta}, \qquad \sum tC\beta^t = \frac{C\beta}{(1-\beta)^2}$$
+
+### Exercise 3.2 (from Exercise Sheet 3)
+
+Suppose the nominal interest rate is 4% and is continuously compounded. Compute the present value, duration, effective duration, and convexity of: (a) an investment that pays you £1,000 at the end of year 2 and £500 at the end of year 3; (b) a liability that requires you to pay £1,500 at the end of years 3 and 4.
+
+With continuous compounding, effective duration = duration.
+
+$$P = \sum C_t e^{-0.04t}, \qquad \tau = \frac{\sum tC_te^{-0.04t}}{P}, \qquad c = \frac{\sum t^2C_te^{-0.04t}}{P}$$
+
+(a)
+$$P = 1000e^{-0.08} + 500e^{-0.12} = 923.12 + 443.46 = 1366.58$$
+$$\tau = \frac{2(923.12)+3(443.46)}{1366.58} = 2.325$$
+$$c = \frac{4(923.12)+9(443.46)}{1366.58} = 5.623$$
+
+(b)
+$$P = 1500e^{-0.12} + 1500e^{-0.16} = 1330.37 + 1278.23 = 2608.60$$
+$$\tau = \frac{3(1330.37)+4(1278.23)}{2608.60} = 3.490$$
+$$c = \frac{9(1330.37)+16(1278.23)}{2608.60} = 12.430$$
 
 ## Spreadsheet
 
