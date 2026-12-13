@@ -7,7 +7,7 @@ module MTH6154 Financial Mathematics I.
 
 | Week | Lesson | Notes | Spreadsheet |
 |---|---|---|---|
-| 1 | Interest rates | [notes](MTH6154PortfolioTemplate/MTH6154Portfolio/lessons/01-InterestRates.md) | [xlsx](Spreadsheets/01-InterestRates.xlsx) |
+| 1 | Interest rates | [notes](MTH6154PortfolioTemplate/MTH6154Portfolio/lessons/01-InterestRates.md) | [xlsx](MTH6154PortfolioTemplate/MTH6154Portfolio/Spreadsheets/01-InterestRates.xlsx) |
 | 2 | Present value | [notes](MTH6154PortfolioTemplate/MTH6154Portfolio/lessons/02-PresentValue.md)| [xlsx](Spreadsheets/02-PresentValue.xlsx) |
 | 3 | Immunisation |[notes](MTH6154PortfolioTemplate/MTH6154Portfolio/lessons/03-Immunisation.md) | |
 | 4 | Bonds | [notes](lMTH6154PortfolioTemplate/MTH6154Portfolio/lessons/04-Bonds.md)| |
