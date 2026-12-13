@@ -16,6 +16,8 @@ module MTH6154 Financial Mathematics I.
 
 
 ## AI use
+I used AI to:
+-  Help me with formula formatting in LaTeX
+-  Used AI to help me find the optimal Excel formulas
+-  Used AI to help me understand the concepts
 
-Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
-my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
