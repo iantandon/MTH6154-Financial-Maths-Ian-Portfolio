@@ -140,4 +140,4 @@ $$r = \frac{1}{10}\ln\frac{30}{14} = 7.62\%$$
 
 ## Spreadsheet
 
-[06-EquitiesandDerivatives.xlsx](../spreadsheets/06-EquitiesandDerivatives.xlsx): This file prices a forward and uses put-call parity to get the put price. It also tabulates payoffs at maturity for forwards, calls and puts. On Forwards & PCP, change B7:B11 and look at the forward price in B16, the put price in B20 and the parity check in B23. On Payoffs, change B7:B8 and look at the payoff table from row 13.
+[06-EquitiesandDerivatives.xlsx](../Spreadsheets/06-EquitiesandDerivatives.xlsx): This file prices a forward and uses put-call parity to get the put price. It also tabulates payoffs at maturity for forwards, calls and puts. On Forwards & PCP, change B7:B11 and look at the forward price in B16, the put price in B20 and the parity check in B23. On Payoffs, change B7:B8 and look at the payoff table from row 13.
