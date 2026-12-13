@@ -158,4 +158,4 @@ $$(c)\quad 0.3e^{0.03} + 0.7e^{0.035} = 1.0340702$$
 
 ## Spreadsheet
 
-[05-StochasticRates.xlsx](../spreadsheets/05-StochasticRates.xlsx): This file shows how uncertain interest rates change an investment's expected balance and risk. On Random Rates, the rate is drawn from three scenarios; change B7:B9 and the rates and probabilities in B13:C15, then look at the expected balance, SD, and Jensen gap in B20:C27. For log-normal, growth is log-normal; change B7:B11 and look at the expected and median values and the chance of reaching the target in B17:B25.
+[05-StochasticRates.xlsx](../Spreadsheets/05-StochasticRates.xlsx): This file shows how uncertain interest rates change an investment's expected balance and risk. On Random Rates, the rate is drawn from three scenarios; change B7:B9 and the rates and probabilities in B13:C15, then look at the expected balance, SD, and Jensen gap in B20:C27. For log-normal, growth is log-normal; change B7:B11 and look at the expected and median values and the chance of reaching the target in B17:B25.
