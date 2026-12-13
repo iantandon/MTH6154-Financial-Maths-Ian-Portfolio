@@ -136,5 +136,5 @@ Question, then your solution.
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../Spreadsheets/01-InterestRates.xlsx): 
+This workbook compares three savings accounts for a house deposit, each with a different compounding frequency, and shows each one's effective rate, final balance, interest earned and inflation-adjusted real rate to find the best one. A second tab charts how a deposit grows over time under simple, annual, quarterly, monthly and continuous interest, showing that more frequent compounding helps but levels off at the continuous limit. Inputs that need to be changed are highlighted in yellow.
