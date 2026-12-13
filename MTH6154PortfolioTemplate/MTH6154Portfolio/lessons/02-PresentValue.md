@@ -127,5 +127,5 @@ Question, then your solution.
 
 ## Spreadsheet
 
-[02-PresentValue.xlsx](MTH6154PortfolioTemplate/MTH6154Portfolio/Spreadsheets/02-PresentValue.xlsx): what it
+[02-PresentValue.xlsx](../Spreadsheets/02-PresentValue.xlsx) what it
 does, which cells to change and what to look at.
