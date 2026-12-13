@@ -99,9 +99,60 @@ A forward rate is an agreement made by an investor to either borrow or lend at a
 $$f_{n_1,n_2} = \left(\frac{(1+s_{n_2})^{n_2}}{(1+s_{n_1})^{n_1}}\right)^{\frac{1}{n_2 - n_1}} - 1$$
 
 ## My example
+An investor sees a two-year bond for sale at £5,400. It has a face value of £5,000, pays a 6% coupon at the end of each year, and repays 101% of the face value at the end ($R = 1.01$).
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+The spot rates are $s_1 = 3\%$ and $s_2 = 4\%$. Assume everyone can borrow and lend at these rates and can short-sell bonds.
+
+1) Write down the bond's cash flows and find its fair price.
+2) Is there an arbitrage opportunity? If so, how could someone make a risk-free profit?
+3) Without finding the exact yield, show that it is below both spot rates. What does this tell the investor about the price?
+4) Find the forward rate $f_{1,2}$ and explain what it means.
+
+Q1)
+
+$$C = 5000 \times 0.06 = 300, \qquad RP = 1.01 \times 5000 = 5050$$
+
+| Time (years) | Cash flow (£) |
+|---|---|
+| 0 | -5,400 |
+| 1 | +300 |
+| 2 | +5,350 |
+
+$$PV = \frac{300}{1.03} + \frac{5350}{(1.04)^2} = 291.26 + 4946.38 = 5237.64$$
+
+Q2)
+
+The bond sells for £5,400 but is only worth £5,237.64, so it is overpriced. Someone could:
+
+1. Short-sell the bond and receive £5,400.
+2. Put £291.26 in a one-year deposit, which grows to £300.
+3. Put £4,946.38 in a two-year deposit, which grows to £5,350.
+
+| Year | Short bond (£) | Deposits (£) | Net (£) |
+|---|---|---|---|
+| 0 | +5,400 | -5,237.64 | +162.36 |
+| 1 | -300 | +300 | 0 |
+| 2 | -5,350 | +5,350 | 0 |
+
+The deposits cover everything owed on the bond, leaving a risk-free profit of £162.36 today.
+
+Q3)
+
+At the lowest spot rate of 3%:
+
+$$PV(0.03) = \frac{300}{1.03} + \frac{5350}{(1.03)^2} = 291.26 + 5042.89 = £5{,}334.15$$
+
+This is below the £5,400 price. A lower rate would be needed to push the PV up to £5,400, so
+
+$$r < 3\% < 4\%$$
+
+If the investor buys the bond they would earn less than market rate so they should buy it at £5,400
+
+Q4)
+
+$$f_{1,2} = \frac{(1.04)^2}{1.03} - 1 = 0.050097 \approx \textbf{5.01\%}$$
+
+This is the rate that can be agreed today for lending or borrowing from year 1 to year 2. Investing at 3% for one year and then at 5.01% for the next year gives the same result as investing at 4% a year for two years.
 
 ## Solved exercises
 
