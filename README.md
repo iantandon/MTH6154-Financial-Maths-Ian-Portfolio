@@ -19,3 +19,4 @@ module MTH6154 Financial Mathematics I.
 
 Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
 my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
+
