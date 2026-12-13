@@ -127,5 +127,4 @@ Question, then your solution.
 
 ## Spreadsheet
 
-[02-PresentValue.xlsx](../Spreadsheets/02-PresentValue.xlsx) what it
-does, which cells to change and what to look at.
+[02-PresentValue.xlsx](../Spreadsheets/02-PresentValue.xlsx) The spreadsheet discounts cash flows three ways: a single future sum (Present Value tab), a bond's NPV/IRR buy decision (NPV & IRR), and a perpetuity converging to C/r (Perpetuities). Change the inputs in column B of each tab (rows 7–10), then look at the PVs in D14:D16, the NPV and IRR in B29:B34, and the perpetuity in B12 on the last tab.
