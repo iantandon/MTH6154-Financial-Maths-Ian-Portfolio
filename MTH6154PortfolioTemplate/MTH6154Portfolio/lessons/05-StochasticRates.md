@@ -132,11 +132,30 @@ $$P_0 = 25000\,e^{0.04424} \approx \textbf{£26,130.80}$$
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 5.1 (from Exercise Sheet 5)
 
-Question, then your solution.
+$R = 3\%$ with probability 0.3 and $3.5\%$ with probability 0.7. You deposit £$P$ for one year. Find the final amount and its expected value if (a) $R$ is continuously compounded; (b) $R$ is the effective rate.
+
+$$(a)\quad Pe^{0.03} = 1.03045P \;(0.3), \qquad Pe^{0.035} = 1.03562P \;(0.7)$$
+$$E = P(0.3e^{0.03} + 0.7e^{0.035}) = 1.03407P$$
+
+$$(b)\quad 1.03P \;(0.3), \qquad 1.035P \;(0.7)$$
+$$E = P(1 + 0.3(0.03) + 0.7(0.035)) = 1.0335P$$
+
+
+
+### Exercise 5.2 (from Exercise Sheet 5)
+
+Same $R$, continuously compounded. Find (a) $E(R)$; (b) $\exp(E(R))$; (c) $E(\exp(R))$; (d) should $E(\exp(R))$ be the same as $\exp(E(R))$?
+
+$$(a)\quad E(R) = 0.3(0.03) + 0.7(0.035) = 0.0335$$
+
+$$(b)\quad e^{0.0335} = 1.0340674$$
+
+$$(c)\quad 0.3e^{0.03} + 0.7e^{0.035} = 1.0340702$$
+
+(d) No. By Jensen's inequality ($e^x$ is convex), $E(e^R) > e^{E(R)}$.
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[05-StochasticRates.xlsx](../spreadsheets/05-StochasticRates.xlsx): This file shows how uncertain interest rates change an investment's expected balance and risk. On Random Rates, the rate is drawn from three scenarios; change B7:B9 and the rates and probabilities in B13:C15, then look at the expected balance, SD, and Jensen gap in B20:C27. For log-normal, growth is log-normal; change B7:B11 and look at the expected and median values and the chance of reaching the target in B17:B25.
