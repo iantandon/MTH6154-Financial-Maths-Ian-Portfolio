@@ -122,11 +122,22 @@ $$S(T) - 3.37 > 84.21 \quad\Longrightarrow\quad S(T) > \textbf{£87.58}$$
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 6.3 (from Exercise Sheet 6)
 
-Question, then your solution.
+Write down an expression of put-call parity if interest is continuously compounded.
+
+$$C - P = S_0 - Ke^{-rT}$$
+
+### Exercise 6.4 (from Exercise Sheet 6)
+
+A stock trades at £12. European call and put options with $T = 10$ and $K = 30$ cost £12.5 and £14.5. Use put-call parity to find the interest rate.
+
+$$12.5 - 14.5 = 12 - 30e^{-10r}$$
+
+$$30e^{-10r} = 14$$
+
+$$r = \frac{1}{10}\ln\frac{30}{14} = 7.62\%$$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[06-EquitiesandDerivatives.xlsx](../spreadsheets/06-EquitiesandDerivatives.xlsx): This file prices a forward and uses put-call parity to get the put price. It also tabulates payoffs at maturity for forwards, calls and puts. On Forwards & PCP, change B7:B11 and look at the forward price in B16, the put price in B20 and the parity check in B23. On Payoffs, change B7:B8 and look at the payoff table from row 13.
