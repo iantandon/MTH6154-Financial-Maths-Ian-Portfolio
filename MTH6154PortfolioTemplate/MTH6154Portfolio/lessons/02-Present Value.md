@@ -56,7 +56,7 @@ The internal rate of return is the rate at which the net present value is equal 
 
 $$0=\sum_{k=1}^{n}\frac{C_k}{(1+IRR)^{t_k}}-C_0$$
 
-# 2.4 Perpetuities
+## 2.4 Perpetuities
 
 A perpetuity is where the payments which are made at regular intervals continue indefinitely. Previously in the notes we looked at assets with maturities however perpetuities do not have a maturity.
 We can work out the present value of these infinite number of payments by doing:
