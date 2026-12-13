@@ -130,9 +130,26 @@ $$r_a = 0.458% $$
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 1.6 (from Exercise Sheet 1)
+Credit card company A charges a 23.4% nominal rate compounded daily, credit card company B charges a 23.5% nominal rate compounded monthly, and credit card company C charges a 24.2% nominal rate compounded annually. Which company offers the best deal?
 
-Question, then your solution.
+$$r_{\text{eff}} = \left(1+\frac{r}{n}\right)^n - 1$$
+
+| Company | Effective rate |
+|---|---|
+| A | $(1+0.234/365)^{365}-1 = 26.35\%$ |
+| B | $(1+0.235/12)^{12}-1 = 26.20\%$ |
+| C | $24.20\%$ |
+
+**Answer: C** (lowest effective rate).
+
+### Exercise 1.8 (from Exercise Sheet 1)
+
+Consider a deposit of \$1 that accrues a nominal interest rate of 100% compounded $n$ times a year. Calculate how much money you will have in the bank in one year as $n$ tends to infinity.
+
+$$\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n = e \approx 2.718$$
+
+**Answer: \$2.72**
 
 ## Spreadsheet
 
