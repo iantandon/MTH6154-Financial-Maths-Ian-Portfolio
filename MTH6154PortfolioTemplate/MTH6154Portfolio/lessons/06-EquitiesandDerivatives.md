@@ -64,14 +64,61 @@ Call: The option is exercised when $S(T) > K$:
 Put: The option is exercised when $S(T) < K$:
 -  $$\text{Put payoff} = \max\big(K - S(T),\, 0\big)$$
 
+# 6.4 Put-Call Parity
 
+The put-call parity is a concept that follows the no-arbitrage principle, where we can find the relationship between call and put option prices. The relationship is as follows:
 
+$$S(0) + P = C + K\,D(T)$$
 
+where:
+
+- $S(0)$ = Current share price.
+- $P$ = Price of the European put option.
+- $C$ = Price of the European call option.
+- $K$ = Strike price.
+- $D(T)$ = Discount factor
+
+This relationship assumes that the underlying assets don't have associated benefits or costs such as dividends or storage costs and that they both have the same exercise price $K$.
+
+The main concept is that, regardless of price changes, the value of the two portfolios on each side will be equal in price to be compliant with the no-arbitrage principle.
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+An investor owns shares in a supermarket. They are worried the share price might fall over the next year and want to protect his investment.
+
+Each share is worth £80 today and pays no dividends. The one-year discount factor is $D(1) = 0.95$. A European call option with a strike price of £80 and one year to expiry costs £7.20.
+
+1) Calculate the fair one-year forward price.
+2) Use put–call parity to find the price of a European put with the same strike and expiry.
+3) Show the value at expiry of:
+   Portfolio A: one share and a short forward contract
+   Portfolio B: one share and one European put
+4) After allowing for the cost of the put, for what share prices is Portfolio B better than Portfolio A?
+
+Q1)
+
+$$F = \frac{S(0)}{D(T)} = \frac{80}{0.95} \approx \textbf{£84.21}$$
+
+A short forward lets the investor fix a selling price of £84.21 in one year.
+
+Q2)
+
+$$P = C + K\,D(T) - S(0) = 7.20 + 80(0.95) - 80 = \textbf{£3.20}$$
+
+Q3)
+
+$$V_A(T) = S(T) + (F - S(T)) = 84.21$$
+$$V_B(T) = S(T) + (80 - S(T))^+ = \max(S(T), 80)$$
+| $S(T)$ | 60 | 70 | 80 | 90 | 100 |
+|---|---|---|---|---|---|
+| A | 84.21 | 84.21 | 84.21 | 84.21 | 84.21 |
+| B | 80 | 80 | 80 | 90 | 100 |
+
+Q4)
+
+The put costs £3.20 today, which is worth $3.20 / 0.95 \approx £3.37$ at expiry. Portfolio B is better when
+
+$$S(T) - 3.37 > 84.21 \quad\Longrightarrow\quad S(T) > \textbf{£87.58}$$
 
 ## Solved exercises
 
