@@ -121,9 +121,23 @@ Q3) The net present value is positive, and the Internal rate of return is greate
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+### Exercise 2.3 (from Exercise Sheet 2)
 
-Question, then your solution.
+You buy a car with a loan of £12,000, to be repaid in 36 equal monthly instalments, the first one in a month's time. The interest rate is 6%, compounded monthly. Calculate the monthly instalment.
+
+$$i = \frac{0.06}{12} = 0.005$$
+
+$$A = \frac{12000 \times 0.005}{1-(1.005)^{-36}} = 365.06$$
+
+### Exercise 2.4 (from Exercise Sheet 2)
+
+A perpetuity pays £2,500 every year. The effective annual interest rate is 4%. Calculate its present value if (a) the first payment is in one year's time, (b) the first payment is today, (c) the first payment is in 10 years' time.
+
+$$(a)\quad PV = \frac{2500}{0.04} = 62{,}500$$
+
+$$(b)\quad PV = 2500 + 62500 = 65{,}000$$
+
+$$(c)\quad PV = 62500 \times (1.04)^{-9} = 43{,}911.67$$
 
 ## Spreadsheet
 
